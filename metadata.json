@@ -1,0 +1,6 @@
+{
+  "name": "AUTODECK",
+  "description": "On-device video and image watermark remover, background remover, and restoration studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
